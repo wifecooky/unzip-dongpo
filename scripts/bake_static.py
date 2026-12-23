@@ -16,6 +16,7 @@ ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).reso
 # 每站：标题；要点开的标签页（按底部导航的序号，每天随机的首页不收）；额外的点击；不写入的元素；
 # history：首页按日期只显示一段的编年数据，直接从源码的 HISTORY 取全部
 SITES = {
+    'yisheng': dict(h1='苏东坡：浮沉一生', tabs=[1, 2, 3], timeline='浮沉编年'),
     'libai': dict(h1='李白', tabs=[1, 2, 3], drop='.poem-sign'),
     'dufu': dict(h1='杜甫', tabs=[1, 2, 3], history='生平九卷'),
     'kongzi': dict(h1='孔子', tabs=[1, 2, 3]),
@@ -76,9 +77,14 @@ def write(page_html, body):
     return re.sub(r'<!--static-->.*?<!--/static-->', lambda _: block, page_html, flags=re.S)
 
 def main():
-    index = ROOT / 'index.html'
+    # 除首页外的子页面
+    return ''.join(bake(f) for f in ('index.html', 'yisheng.html', 'nianpu.html') if (ROOT / f).exists())
+
+def bake(file):
+    index = ROOT / file
     src = index.read_text()
     host = re.search(r'canonical" href="https://([\w-]+)\.', src)[1]
+    if file != 'index.html': host = index.stem
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a): pass
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(ROOT)))
@@ -88,7 +94,7 @@ def main():
         b = p.chromium.launch(channel='chrome')
         pg = b.new_page(viewport={'width': 480, 'height': 900}, locale='zh-CN')
         hook(pg)
-        pg.goto(f'http://127.0.0.1:{srv.server_port}/')
+        pg.goto(f'http://127.0.0.1:{srv.server_port}/{file}')
         pg.wait_for_timeout(1500)
         if host == 'dongpo-pyq':
             title = '苏东坡的朋友圈'
@@ -99,6 +105,10 @@ def main():
                     if n['ring'] == ring:
                         items.append(('h3', n['name'].replace(' ', '') + (f"（{n['alt']}）" if n.get('alt') else '')))
                         items.append(('p', '、'.join(tags.get(t, t) for t in n.get('tags', [])) + '。' + n['note'] if n.get('tags') else n['note']))
+        elif host == 'nianpu':
+            title = '东坡先生年谱'
+            pg.click('#btnExpand')
+            items += pg.evaluate(READ, ['.main', '.yr-cue,.ops-row,.facet-bar,.yr-tags'])
         elif pg.locator('.t-node').count():
             title = '解压苏东坡：苏轼一生的八个时期'
             for i in range(pg.locator('.t-node').count()):
@@ -113,6 +123,10 @@ def main():
                 for h in pg.evaluate('(' + re.search(r'var HISTORY = (\[.*?\n  \]);', src, re.S)[1] + ')'):
                     items.append(('h3', f"{h['year']} 年，{h['age']} 岁，{h['city']}" + (f"（{h['era'].replace(' ', '')}）" if h.get('era') else '')))
                     items += [('p', h['event'])] if h.get('event') else [('p', '艺事：' + h['art']), ('p', '国事：' + h['state'])]
+            if cfg.get('timeline'):
+                items.append(('h2', cfg['timeline']))
+                for h in pg.evaluate('TIMELINE'):
+                    items += [('h3', f"{h['year']} 年，{h['age']} 岁，{h['place']}：{h['title'].replace(' ', '')}"), ('p', h['event'] + h['work'])]
             for i in cfg['tabs']:
                 btn = pg.locator('.nav button').nth(i)
                 btn.click(); pg.wait_for_timeout(250)
@@ -124,7 +138,7 @@ def main():
     body = f'<section id="static-text" aria-label="{title}">\n' + render(items) + '\n</section>'
     if '<h1' not in re.sub(r'<!--static-->.*?<!--/static-->', '', src, flags=re.S): body = f'<h1 class="sr-only">{title}</h1>\n' + body
     index.write_text(write(src, body))
-    print(host, '静态正文', len(re.sub(r'<[^>]+>|\s', '', body)), '字')
+    print(file, '静态正文', len(re.sub(r'<[^>]+>|\s', '', body)), '字')
     return body
 
 def hook(page): pass

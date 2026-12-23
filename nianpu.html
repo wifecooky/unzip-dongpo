@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>东坡先生年谱 · 宋 王宗稷 撰 — 苏东坡编年谱录</title>
+<meta name="description" content="《东坡先生年谱》，南宋王宗稷撰。自景祐三年（1036）眉山诞生，至建中靖国元年（1101）常州病逝，逐年白话重述苏轼行迹、诗文与仕宦升沉，并摘引原文。">
+<meta name="keywords" content="东坡先生年谱,苏轼年谱,王宗稷,苏东坡,编年,乌台诗案,黄州,惠州,儋州">
+<link rel="canonical" href="https://sudongpo.thewang.net/nianpu">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sudongpo.thewang.net/nianpu">
+<meta property="og:title" content="东坡先生年谱 · 宋 王宗稷 撰">
+<meta property="og:description" content="自眉山至常州，六十六年。逐年白话重述苏轼行迹、诗文与仕宦升沉。">
+<meta property="og:image" content="https://sudongpo.thewang.net/og-image.png">
+<meta property="og:site_name" content="东坡传">
+<meta property="og:locale" content="zh_CN">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="东坡先生年谱 · 宋 王宗稷 撰">
+<meta name="twitter:description" content="自眉山至常州，六十六年。逐年白话重述苏轼行迹、诗文与仕宦升沉。">
+<meta name="twitter:image" content="https://sudongpo.thewang.net/og-image.png">
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "name": "东坡先生年谱",
+  "headline": "东坡先生年谱 · 宋 王宗稷 撰",
+  "description": "自景祐三年（1036）至建中靖国元年（1101），逐年白话重述苏轼行迹、诗文与仕宦升沉。",
+  "url": "https://sudongpo.thewang.net/nianpu",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Person",
+    "name": "苏轼",
+    "alternateName": "苏东坡",
+    "birthDate": "1037",
+    "deathDate": "1101"
+  }
+}
+</script>
+<!-- Google Fonts: 海外用 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;700;900&family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+<!-- Google Fonts 中国镜像 (fonts.loli.net) -->
+<link rel="preconnect" href="https://fonts.loli.net">
+<link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+<link href="https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@300;400;500;700;900&family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+:root {
+  --moon: #E8E2D2;
+  --moon-light: #F0EBDC;
+  --moon-pale: #F8F4E8;
+  --moon-shade: #C8BFA8;
+  --river: #2B3540;
+  --river-soft: #3F4A56;
+  --river-pale: #6A7480;
+  --ink: #1A1612;
+  --ink-soft: #322C24;
+  --ink-dim: rgba(26, 22, 18, 0.55);
+  --cinnabar: #A23A2C;
+  --cinnabar-soft: #B85042;
+  --cinnabar-pale: rgba(162, 58, 44, 0.07);
+  --gold: #9C7A30;
+  --jade: #6B7A4F;
+  --shadow: rgba(40, 30, 20, 0.18);
+}
+
+html, body { height: 100%; }
+body { background: #0E0C09; word-break: keep-all; overflow-wrap: break-word; }
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 60% 30% at 50% 4%, rgba(232, 226, 210, 0.5), transparent 60%),
+    radial-gradient(ellipse 80% 35% at 50% 100%, rgba(43, 53, 64, 0.18), transparent 65%),
+    repeating-linear-gradient(91deg, transparent 0, transparent 6px, rgba(40, 30, 15, 0.020) 6px, rgba(40, 30, 15, 0.020) 7px),
+    linear-gradient(180deg, #EFE9D8 0%, #DDD4BC 60%, #B8AC92 100%);
+  color: var(--ink);
+  font-family: 'Noto Serif SC', 'STSong', 'Songti SC', serif;
+  padding-bottom: 88px;
+  position: relative;
+  /* clip (not hidden): does not create a scroll container, so the sticky facet bar still works */
+  overflow: clip;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.5);
+}
+
+.moon {
+  position: absolute;
+  top: 32px; right: 26px;
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #FBF6E8 0%, #E8E2D2 65%, #C8BFA8 100%);
+  box-shadow: 0 0 30px rgba(248, 244, 232, 0.8), 0 0 60px rgba(248, 244, 232, 0.4), inset -6px -6px 14px rgba(160, 145, 110, 0.25);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.header {
+  position: relative;
+  z-index: 3;
+  padding: 28px 22px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 0.5px solid rgba(40, 30, 15, 0.25);
+}
+
+.brand-block { display: flex; align-items: baseline; gap: 16px; }
+
+.brand {
+  font-family: 'Ma Shan Zheng', 'Noto Serif SC', serif;
+  font-weight: 400;
+  font-size: 56px;
+  letter-spacing: 4px;
+  color: var(--ink);
+  line-height: 1;
+  position: relative;
+}
+.brand::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -8px;
+  width: 40px; height: 1px;
+  background: var(--cinnabar);
+}
+
+.brand-vert {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--ink-soft);
+  writing-mode: vertical-rl;
+  line-height: 1.7;
+  margin-top: 2px;
+  border-left: 0.5px solid var(--ink-dim);
+  padding-left: 8px;
+}
+
+.brand-en {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 9px;
+  letter-spacing: 5px;
+  color: var(--cinnabar);
+  margin-top: 14px;
+  text-transform: uppercase;
+}
+
+.brand-bottom {
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: var(--ink-soft);
+  font-family: 'ZCOOL XiaoWei', serif;
+}
+
+.seal-round {
+  width: 56px; height: 56px;
+  border: 2px solid var(--cinnabar);
+  border-radius: 50%;
+  background: var(--cinnabar-pale);
+  color: var(--cinnabar);
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transform: rotate(-3deg);
+  box-shadow: 1px 2px 0 rgba(162, 58, 44, 0.18);
+}
+
+.tagline {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  margin: 16px 22px 4px;
+  font-size: 12px;
+  letter-spacing: 8px;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'ZCOOL XiaoWei', serif;
+}
+.tagline::before, .tagline::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(40, 30, 15, 0.4), transparent);
+}
+
+.main { position: relative; z-index: 2; padding: 8px 18px 20px; }
+
+.np-intro {
+  font-size: 13.5px;
+  line-height: 2;
+  color: var(--ink);
+  letter-spacing: 1px;
+  padding: 14px 16px;
+  margin: 14px 0 16px;
+  background: rgba(60, 50, 40, 0.05);
+  border-left: 2px solid var(--cinnabar);
+  font-weight: 500;
+}
+
+.facet-bar {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  margin: 0 -18px;
+  padding: 10px 18px 6px;
+  background: rgba(239, 233, 216, 0.92);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-bottom: 0.5px solid rgba(40, 30, 15, 0.25);
+}
+
+.tag-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+.tag-row::-webkit-scrollbar { display: none; }
+.tag-chip { flex-shrink: 0; padding: 6px 13px; border: 0.5px solid rgba(40, 30, 15, 0.35); background: rgba(232, 226, 210, 0.55); font-family: 'Noto Serif SC', serif; font-size: 13px; color: var(--ink-soft); cursor: pointer; letter-spacing: 2px; border-radius: 0; }
+.tag-chip.active { background: var(--ink); color: var(--moon-pale); border-color: var(--ink); font-weight: 500; }
+
+.ops-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin: 10px 2px 4px;
+  font-family: 'ZCOOL XiaoWei', serif;
+}
+.ops-btn { background: none; border: none; font-family: inherit; font-size: 12px; letter-spacing: 3px; color: var(--ink-dim); cursor: pointer; padding: 2px 0; }
+.ops-btn:active { color: var(--cinnabar); }
+
+.div-label {
+  text-align: center;
+  margin: 30px 0 6px;
+  font-size: 12px;
+  letter-spacing: 8px;
+  color: var(--cinnabar);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+  font-family: 'Noto Serif SC', serif;
+}
+.div-label::before, .div-label::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(162, 58, 44, 0.35), transparent);
+}
+.era-sub {
+  text-align: center;
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--ink-dim);
+  margin-bottom: 20px;
+}
+
+.yr { display: grid; grid-template-columns: 84px 1fr; gap: 14px; transition: opacity 0.3s; }
+.yr.dim { opacity: 0.26; }
+
+.yr-left { text-align: right; padding-top: 1px; }
+.yr-year { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 19px; line-height: 1; color: var(--ink); }
+.yr-era { font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; color: var(--ink-dim); margin-top: 7px; letter-spacing: 1px; line-height: 1.6; }
+.yr-age { font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; color: var(--cinnabar); margin-top: 4px; letter-spacing: 1px; }
+
+.yr-right { position: relative; border-left: 1px solid rgba(40, 30, 15, 0.25); padding-left: 16px; padding-bottom: 28px; min-width: 0; }
+.yr-dot { position: absolute; top: 6px; border-radius: 50%; }
+.yr-dot.major { left: -6.5px; width: 12px; height: 12px; background: var(--cinnabar); box-shadow: 0 0 0 3px rgba(239, 233, 216, 0.9); }
+.yr-dot.minor { left: -4px; width: 7px; height: 7px; background: var(--river); box-shadow: 0 0 0 3px rgba(239, 233, 216, 0.9); }
+
+.yr-head { cursor: pointer; display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; }
+.yr-title { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 16.5px; line-height: 1.6; letter-spacing: 1px; color: var(--ink); }
+.yr-place { font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; color: var(--cinnabar); border: 0.5px solid var(--cinnabar); padding: 1px 7px; letter-spacing: 1px; white-space: nowrap; }
+.yr-tags { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 6px; font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; letter-spacing: 2px; color: var(--ink-dim); }
+
+.yr-detail { margin-top: 12px; animation: leafIn 0.35s ease both; }
+.yr-detail p { font-size: 13.5px; line-height: 2; color: var(--ink); letter-spacing: 1px; font-weight: 500; margin-bottom: 10px; }
+.yr-quotes { margin-top: 2px; border-left: 2px solid var(--cinnabar); padding: 2px 0 2px 12px; display: flex; flex-direction: column; gap: 10px; background: rgba(255, 248, 225, 0.4); }
+.yr-quote .qt { font-size: 13px; line-height: 1.9; color: var(--ink-soft); letter-spacing: 1px; font-weight: 500; }
+.yr-quote .qs { font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; color: var(--cinnabar); margin-top: 2px; letter-spacing: 1px; }
+.yr-quote .qs::before { content: '—— '; }
+
+.yr-cue { cursor: pointer; margin-top: 8px; font-family: 'ZCOOL XiaoWei', serif; font-size: 10px; letter-spacing: 2px; color: var(--ink-dim); }
+
+@keyframes leafIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.np-coda {
+  margin: 28px 0 12px;
+  text-align: center;
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 11px;
+  color: var(--ink-dim);
+  letter-spacing: 3px;
+  line-height: 2.2;
+  padding: 18px 0 6px;
+  border-top: 0.5px solid rgba(40, 30, 15, 0.25);
+}
+
+.nav { position: fixed; bottom: 0; left: 0; right: 0; max-width: 480px; margin: 0 auto; background: var(--ink); display: flex; justify-content: space-around; padding: 10px 6px 14px; z-index: 10; border-top: 1px solid var(--cinnabar); box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3); }
+.nav-item { flex: 1; background: none; border: none; color: rgba(232, 226, 210, 0.42); font-family: 'Noto Serif SC', serif; font-size: 11px; cursor: pointer; padding: 6px 2px; display: flex; flex-direction: column; align-items: center; gap: 4px; letter-spacing: 3px; transition: color 0.15s; font-weight: 500; text-decoration: none; }
+.nav-item.active { color: var(--moon-pale); cursor: default; }
+.nav-icon { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 18px; letter-spacing: 0; }
+.nav-item.active .nav-icon { color: #C25040; }
+.nav-item.active::after { content: ''; width: 14px; height: 1.5px; background: var(--cinnabar); margin-top: 1px; }
+
+@media (max-width: 360px) {
+  .brand { font-size: 46px; }
+  .yr { grid-template-columns: 74px 1fr; gap: 10px; }
+}
+</style>
+<style>
+.js #static-text { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.related { margin: 28px 16px 12px; font-size: 13px; line-height: 2; text-align: center; letter-spacing: .05em; }
+.related a { color: inherit; margin-left: 12px; text-decoration: underline; text-underline-offset: 4px; }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<!--static-->
+<h1 class="sr-only">东坡先生年谱</h1>
+<section id="static-text" aria-label="东坡先生年谱">
+<p>南宋王宗稷为苏轼编纂的编年谱录。自景祐三年诞生，至建中靖国元年病逝常州，逐年记录其行迹、诗文与仕宦升沉。下文依原谱纪年，以白话重述，并摘引原文——轻点各年标题，可展开详述。</p>
+<h2>仁宗朝</h2>
+<p>景祐·宝元·康定·庆历·皇祐·至和·嘉祐 1036 – 1063</p>
+<p>1036</p>
+<p>景祐三年<br>丙子</p>
+<p>一岁</p>
+<p>生于眉州，眉州眉山</p>
+<p>十二月十九日，苏轼生于眉州眉山。他后来在诗中屡屡提起自己的生辰，与友人同属丙子，笑称同生共老。相传其命宫在磨蝎，与韩愈相类，议者由此附会他一生「才气汪洋而晚年多难」。</p>
+<p>「嗟我与君皆丙子。」</p>
+<p>《送沈逵》</p>
+<p>「十二月十九日东坡生日，置酒赤壁矶上。」</p>
+<p>《玉局文》</p>
+<p>1042</p>
+<p>庆历二年<br>壬午</p>
+<p>七岁</p>
+<p>七岁知读书，眉州</p>
+<p>七岁的苏轼已知读书。他曾回忆此时见过一位年逾九十的眉州老尼，姓朱，还能说起五代后蜀孟昶宫中的旧事——多年后，这段记忆化作《洞仙歌》的由来。</p>
+<p>「仆七岁时，见眉州老尼，姓朱，年九十余，能知孟昶宫中事。」</p>
+<p>《洞仙歌》自序</p>
+<p>1043</p>
+<p>庆历三年<br>癸未</p>
+<p>八岁</p>
+<p>入小学，师从张易简，眉州</p>
+<p>八岁入小学，以道士张易简为师，老师于众弟子中独独看重苏轼与陈太初两人。也在这一年，他从乡校中初见石守道《庆历圣德诗》，追问诗中所颂十一人是谁，少年心志已隐隐可见。</p>
+<p>「吾八岁入小学，以道士张易简为师，师独称吾与陈太初者。」</p>
+<p>《志林》</p>
+<p>1045</p>
+<p>庆历五年<br>乙酉</p>
+<p>十岁</p>
+<p>母授《范滂传》，眉州</p>
+<p>父亲宦学四方，母亲程氏亲自授书。读《后汉书·范滂传》至范滂赴死一段，母亲喟然长叹。苏轼在旁问：「我若做范滂，母亲允许吗？」程氏答：「你能做范滂，我难道不能做范滂的母亲？」苏轼自此发奋，立志用世。</p>
+<p>「汝能为滂，吾顾不能为滂母耶？」</p>
+<p>子由《亡兄墓志》</p>
+<p>1047</p>
+<p>庆历七年<br>丁亥</p>
+<p>十二岁</p>
+<p>得天石砚，眉州</p>
+<p>十二岁，在纱縠行老宅的空地上与群童凿地为戏，掘得一方异石，叩之铿然有声，后作《天石砚铭》记之。也在这年，父亲苏洵自江南归来。</p>
+<p>「得异石铿然，扣之有声。」</p>
+<p>《天石砚铭》</p>
+<p>1052</p>
+<p>皇祐四年<br>壬辰</p>
+<p>十七岁</p>
+<p>始与刘仲达交游，眉山</p>
+<p>十七岁，开始与刘仲达往来于眉山之间。</p>
+<p>「余年十七，始与刘仲达往来于眉山。」</p>
+<p>《满庭芳》序</p>
+<p>1054</p>
+<p>至和元年<br>甲午</p>
+<p>十九岁</p>
+<p>娶王弗，眉州青神</p>
+<p>十九岁，娶眉州青神王方之女王弗，时王弗十六岁。这段姻缘至治平二年王弗病逝而止，她年仅二十七。</p>
+<p>「生十有六岁，而归于某。」</p>
+<p>《王氏墓志》</p>
+<p>1055</p>
+<p>至和二年<br>乙未</p>
+<p>二十岁</p>
+<p>游成都，谒张安道，成都</p>
+<p>二十岁，游成都，拜谒张方平（安道）。张一见，便以国士相待。同年，晁美叔慕名求交。</p>
+<p>「某年二十，以诸生见公成都，一见待以国士。」</p>
+<p>《乐全先生文集序》</p>
+<p>1056</p>
+<p>嘉祐元年<br>丙申</p>
+<p>二十一岁</p>
+<p>出蜀，举进士，出蜀·过扶风</p>
+<p>二十一岁，离蜀赴京应进士举，途经扶风，一时求宿馆舍不得，只能投宿逆旅。</p>
+<p>「始余丙申岁举进士，过扶风。」</p>
+<p>《凤鸣驿记》</p>
+<p>1057</p>
+<p>嘉祐二年<br>丁酉</p>
+<p>二十二岁</p>
+<p>礼部登第，欧阳修惊为异人，京师</p>
+<p>二十二岁赴礼部试，寓兴国寺浴室院。主考欧阳修得其《刑赏忠厚之至论》，惊为异人，本欲拔为第一，又疑是门生曾巩所作，避嫌置为第二；后以《春秋》对义居首，殿试中乙科。自此为欧阳修、韩琦、富弼所重，皆以国士相待。然而登第未久，四月，母亲程氏卒于眉州，兄弟丁忧归乡。</p>
+<p>「此我辈人也，吾当避之。」</p>
+<p>欧阳修语·《太息一篇》</p>
+<p>1059</p>
+<p>嘉祐四年<br>己亥</p>
+<p>二十四岁</p>
+<p>服除，舟行适楚，舟行适楚</p>
+<p>二十四岁，守丧期满。十二月，侍父亲苏洵舟行赴楚，舟中无事，触物成咏，父子兄弟之作合为《南行集》。</p>
+<p>「舟中无事，杂然有触于中，而发于咏叹。」</p>
+<p>《南行前集序》</p>
+<p>1060</p>
+<p>嘉祐五年<br>庚子</p>
+<p>二十五岁</p>
+<p>授福昌县主簿，河南福昌</p>
+<p>二十五岁，授河南府福昌县主簿。正月过唐州，见太守赵尚宽重修陂渠、灌溉民田，为作《新渠》诗五章。</p>
+<p>「为《新渠诗》五章，以告于道路。」</p>
+<p>《新渠》诗序</p>
+<p>1061</p>
+<p>嘉祐六年<br>辛丑</p>
+<p>二十六岁</p>
+<p>制科入三等，签判凤翔，赴凤翔</p>
+<p>二十六岁，应制科考试，入第三等（宋制极难得），授大理评事、凤翔府签判——仕途自此始。十二月赴任，与弟苏辙分别，马上赋诗；到任作《石鼓歌》《凤翔八观》。</p>
+<p>「冬十二月岁辛丑，我初从政见鲁叟。」</p>
+<p>《石鼓》诗</p>
+<p>1062</p>
+<p>嘉祐七年<br>壬寅</p>
+<p>二十七岁</p>
+<p>官于凤翔，凤翔</p>
+<p>二十七岁，官于凤翔。二月作《诏郡吏分往属县决囚》五百言寄子由；重九不预会，登普门寺僧阁，怀念远方的弟弟。</p>
+<p>1063</p>
+<p>嘉祐八年<br>癸卯</p>
+<p>二十八岁</p>
+<p>作《思治论》，凤翔</p>
+<p>二十八岁，仍官凤翔，作《思治论》，论天下治乱之道。</p>
+<h2>英宗朝</h2>
+<p>治平 1064 – 1067</p>
+<p>1064</p>
+<p>治平元年<br>甲辰</p>
+<p>二十九岁</p>
+<p>官于凤翔，凤翔</p>
+<p>二十九岁，在凤翔任上，任将满。</p>
+<p>1065</p>
+<p>治平二年<br>乙巳</p>
+<p>三十岁</p>
+<p>罢凤翔任，直史馆；妻王弗卒，京师</p>
+<p>三十岁，自凤翔罢任还朝，判登闻鼓院。英宗久闻其名，欲仿唐故事召入翰林，宰相以近例阻之，乃召试秘阁，入三等，得直史馆。这一年，妻子王弗卒于京师。</p>
+<p>1066</p>
+<p>治平三年<br>丙午</p>
+<p>三十一岁</p>
+<p>父苏洵卒，扶柩归蜀，京师 → 蜀</p>
+<p>三十一岁，在京师直史馆。四月，父亲苏洵病逝，所修《太常因革礼》书成方奏而未及报。英宗闻而伤之，命有司备舟载丧，归葬于蜀。兄弟扶柩还乡。</p>
+<p>1067</p>
+<p>治平四年<br>丁未</p>
+<p>三十二岁</p>
+<p>居丧，葬苏洵于眉州，眉州</p>
+<p>三十二岁，居丧眉州。八月，葬父亲苏洵。</p>
+<h2>神宗朝</h2>
+<p>熙宁·元丰 1068 – 1085</p>
+<p>1068</p>
+<p>熙宁元年<br>戊申</p>
+<p>三十三岁</p>
+<p>免丧，造四菩萨阁，眉州 → 京师</p>
+<p>三十三岁，守丧期满。曾从往来僧人之劝，为亡父舍施，载四菩萨版归乡，造大阁藏之，十月作《四菩萨阁记》。</p>
+<p>1069</p>
+<p>熙宁二年<br>己酉</p>
+<p>三十四岁</p>
+<p>还朝，监官告院，京师</p>
+<p>三十四岁，还朝，监官告院。</p>
+<p>1070</p>
+<p>熙宁三年<br>庚戌</p>
+<p>三十五岁</p>
+<p>监官告院，京师</p>
+<p>三十五岁，仍监官告院。作《送章子平》诗；馆阁同僚补外，依例分韵饯送，他多有送别之作。范镇曾举荐他充任谏官。</p>
+<p>1071</p>
+<p>熙宁四年<br>辛亥</p>
+<p>三十六岁</p>
+<p>与新法立异，通判杭州，通判杭州</p>
+<p>三十六岁，王安石欲变科举，神宗令两制三馆集议，苏轼献上三言，不合新党之意；又上《谏买灯疏》。御史遂以杂事诬奏其过失，苏轼一言不辩，乞求外任以避之，除通判杭州。十一月到任，作《初到杭州寄子由》两绝。</p>
+<p>「御史以杂事诬奏先生过失，未尝一言以自辩，乞外任避之。」</p>
+<p>年谱</p>
+<p>1072</p>
+<p>熙宁五年<br>壬子</p>
+<p>三十七岁</p>
+<p>通判杭州，吉祥寺赏牡丹，杭州</p>
+<p>三十七岁，通判杭州。三月随太守沈立同赏牡丹于吉祥寺，作《牡丹记》；监科场试，有《试院煎茶》《催试官考较戏作》；八月十七登望湖楼观榜；腊月访孤山惠勤、惠思二僧。</p>
+<p>「熙宁五年三月二十三日，余从太守沈公观花于吉祥寺。」</p>
+<p>《牡丹记》序</p>
+<p>1073</p>
+<p>熙宁六年<br>癸丑</p>
+<p>三十八岁</p>
+<p>观钱塘潮，修六井，杭州</p>
+<p>三十八岁，通判杭州。八月十五于安济亭上作《观潮》诗；作《钱塘六井记》，记太守陈述古修复六井、济民之利。奔走于润州、秀州、湖州之间，唱和之作甚多。</p>
+<p>「熙宁五年，太守陈公述古至，问民之利病。」</p>
+<p>《钱塘六井记》</p>
+<p>1074</p>
+<p>熙宁七年<br>甲寅</p>
+<p>三十九岁</p>
+<p>纳朝云，移知密州，杭州 → 密州</p>
+<p>三十九岁，通判杭州。是年纳侍妾王朝云，时朝云年方十二。因弟苏辙在济南，求为东州守，遂得移知密州。秋末去杭，与杨元素同舟，张先、陈令举等相从，夜半月出，置酒垂虹亭，八十五岁的张先作《定风波》。</p>
+<p>「夜半月出，置酒垂虹亭上。子野年八十五，以歌词闻于天下。」</p>
+<p>《记游松江说》</p>
+<p>1075</p>
+<p>熙宁八年<br>乙卯</p>
+<p>四十岁</p>
+<p>到密州任，作《后杞菊赋》，密州</p>
+<p>四十岁，到密州任，到郡二十余日即上《论灾伤书》，又论密州盐税之弊。作《后杞菊赋》，自述宦游十九年、家计日贫、斋厨萧然。常山祈雨有应，为立雩泉。</p>
+<p>「予仕宦十有九年，家日益贫，移守胶西，而斋厨索然。」</p>
+<p>《后杞菊赋》序</p>
+<p>1076</p>
+<p>熙宁九年<br>丙辰</p>
+<p>四十一岁</p>
+<p>中秋作《水调歌头》怀子由，密州</p>
+<p>四十一岁，在密州任。中秋欢饮达旦，作《水调歌头》（「明月几时有」）怀念子由，又作《薄薄酒》二章。写《超然台记》寄李清臣，作《表忠观碑》。</p>
+<p>「是年中秋，欢饮达旦，作《水调歌头》怀子由。」</p>
+<p>年谱</p>
+<p>1077</p>
+<p>熙宁十年<br>丁巳</p>
+<p>四十二岁</p>
+<p>徙知徐州，率民抗洪，徐州</p>
+<p>四十二岁，自密州改知徐州。四月赴任，与子由相会于澶濮之间，同赴彭城，留百余日，夜宿逍遥堂。是年黄河决口曹村，八月水抵徐州城下，苏轼督率军民筑堤抗洪，十月水退城全，朝廷降诏奖谕，作《河复》诗。</p>
+<p>「自密徙徐，是岁河决曹村。」</p>
+<p>子由《墓志》</p>
+<p>1078</p>
+<p>元丰元年<br>戊午</p>
+<p>四十三岁</p>
+<p>筑黄楼，作《放鹤亭记》《日喻》，徐州</p>
+<p>四十三岁，在徐州任。春旱，于城东石潭置虎头祈雨，作《起伏龙行》。朝廷发钱米、起夫役，改筑徐州外城，于东门建大楼，以黄土垩之，取土能胜水之意，名曰「黄楼」，子由为作《黄楼赋》。又作《放鹤亭记》《日喻》。</p>
+<p>「名之曰黄楼，以土实胜水故也。」</p>
+<p>《熙宁防河录》</p>
+<p>1079</p>
+<p>元丰二年<br>己未</p>
+<p>四十四岁</p>
+<p>乌台诗案，系狱百日，湖州·御史台狱</p>
+<p>四十四岁，三月自徐州移知湖州。言事者摘《湖州到任谢表》为谤，七月二十八日，中使皇甫遵至湖州追摄。亲友惊散，唯王子立、子敏两生不去，送他出郊，慷慨相别。</p>
+<p>八月十八日入御史台狱，狱中作《寄子由诗二首》，自以为将死。十二月二十九日，责授黄州团练副使、本州安置——自八月坐狱，至此约百日。出狱再寄子由，有「百日归期恰及春」之句。</p>
+<p>「死生祸福，天也，公其如天何！」</p>
+<p>王子立·《墓志》</p>
+<p>「百日归期恰及春。」</p>
+<p>出狱诗</p>
+<p>1080</p>
+<p>元丰三年<br>庚申</p>
+<p>四十五岁</p>
+<p>谪居黄州，寓定惠院、迁临皋，黄州</p>
+<p>四十五岁，责黄州。正月自京师启程，蔡州道上遇雪，过岐亭访故人陈慥（季常），留五日。二月一日抵黄州，寓居定惠院，作《初到黄州》诗；后迁临皋亭。谪居无所用心，遂覃思《易》《论语》，始作《易传》《论语说》。定惠院海棠一株，土人不识其贵，他题诗「也知造物有深意，故遣佳人在幽谷」。</p>
+<p>「也知造物有深意，故遣佳人在幽谷。」</p>
+<p>《寓居定惠院》</p>
+<p>「到黄州无所用心，覃思《易》《论语》，若有所得。」</p>
+<p>《上文潞公书》</p>
+<p>1081</p>
+<p>元丰四年<br>辛酉</p>
+<p>四十六岁</p>
+<p>请故营地，躬耕东坡，黄州</p>
+<p>四十六岁，寓临皋亭。故人马正卿见他乏食，替他向郡中请得城东故营地数十亩，使躬耕其中——「东坡」之名自此而来。冬至，侄安节远来，饮酒甚乐。</p>
+<p>「故人马正卿哀予乏食，于郡请故营地，使躬耕其中。」</p>
+<p>《东坡八首》序</p>
+<p>1082</p>
+<p>元丰五年<br>壬戌</p>
+<p>四十七岁</p>
+<p>筑雪堂，自号东坡居士；前后《赤壁赋》，黄州</p>
+<p>四十七岁，在东坡筑雪堂，大雪中落成，四壁绘雪，自号「东坡居士」。三月游蕲水清泉寺，作《浣溪沙》（「谁道人生无再少」）；作《寒食》诗，叹「自我来黄州，已见三寒食」。七月既望游赤壁，作《赤壁赋》；十月复游，作《后赤壁赋》。</p>
+<p>「壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。」</p>
+<p>《赤壁赋》</p>
+<p>「自我来黄州，已见三寒食。」</p>
+<p>《寒食》诗</p>
+<p>1083</p>
+<p>元丰六年<br>癸亥</p>
+<p>四十八岁</p>
+<p>《记承天寺夜游》，黄州</p>
+<p>四十八岁，在黄州。十月十二夜至承天寺寻张怀民，相与步于中庭，见庭中月光如积水空明，水中藻荇交横，原是竹柏之影——遂成《记承天寺夜游》。</p>
+<p>「庭中如积水空明，水中藻荇，盖竹柏影也。」</p>
+<p>《记承天寺夜游》</p>
+<p>1084</p>
+<p>元丰七年<br>甲子</p>
+<p>四十九岁</p>
+<p>量移汝州，游庐山题西林壁，黄州 → 汝州</p>
+<p>四十九岁，四月得量移汝州之命。别雪堂邻里，作《满庭芳》，有「坐见黄州再闰」之句；作《安国寺记》。赴汝途中游庐山，山谷奇秀，应接不暇，作《题西林壁》「不识庐山真面目，只缘身在此山中」；又赴高安别子由。岁末抵泗州。</p>
+<p>「不识庐山真面目，只缘身在此山中。」</p>
+<p>《题西林壁》</p>
+<p>「嗟我与君皆丙子，四十九年穷不死。」</p>
+<p>《送沈逵》</p>
+<p>1085</p>
+<p>元丰八年<br>乙丑</p>
+<p>五十岁</p>
+<p>神宗崩，起知登州，召还，登州·还朝</p>
+<p>五十岁，上书求居常州，得旨归阳羡。五月复朝奉郎、知登州。到登州仅五日，即以礼部郎官召还；到省半月，除起居舍人。在登州作《海市》诗、《登州蓬莱阁》诗。神宗崩、哲宗立，政局骤变，苏轼命运随之逆转。</p>
+<p>「到郡五日，以礼部郎官召；到省半月，除起居舍人。」</p>
+<p>年谱</p>
+<h2>哲宗朝</h2>
+<p>元祐·绍圣·元符 1086 – 1100</p>
+<p>1086</p>
+<p>元祐元年<br>丙寅</p>
+<p>五十一岁</p>
+<p>骤迁中书舍人、翰林学士，京师</p>
+<p>五十一岁，以七品服入侍延和殿，改赐银绯，旋除中书舍人，再迁翰林学士、知制诰。旧党执政，苏轼一年之内连擢清要，登仕途之顶。</p>
+<p>「元祐元年，余为中书舍人，复迁翰林学士知制诰。」</p>
+<p>《志林》</p>
+<p>1087</p>
+<p>元祐二年<br>丁卯</p>
+<p>五十二岁</p>
+<p>翰林学士，兼侍读，京师</p>
+<p>五十二岁，为翰林学士，复除侍读。所作高文大册，传播于夷夏之间。</p>
+<p>1088</p>
+<p>元祐三年<br>戊辰</p>
+<p>五十三岁</p>
+<p>知贡举，京师</p>
+<p>五十三岁，任翰林学士，知贡举（主持省试）。门生李方叔不第，愧而作诗谢之。是年有「白发苍颜五十三」之句。</p>
+<p>「白发苍颜五十三。」</p>
+<p>《和子由元日省宿致斋》</p>
+<p>1089</p>
+<p>元祐四年<br>己巳</p>
+<p>五十四岁</p>
+<p>出知杭州，知杭州</p>
+<p>五十四岁，累章请求外任，除龙图阁学士、知杭州。宣仁太后念其曾辩蔡确之谤，出郊时遣内侍赐龙茶、银盒。七月三日到任，谢表云「江山故国，所至如归」——距上次通守杭州已十六年。子由则代其为翰林学士，并出使契丹。</p>
+<p>「江山故国，所至如归。父老遗民，与臣相问。」</p>
+<p>知杭州谢表</p>
+<p>1090</p>
+<p>元祐五年<br>庚午</p>
+<p>五十五岁</p>
+<p>治理西湖，杭州</p>
+<p>五十五岁，在杭州任。上《论西湖状》，疏浚西湖（后世「苏堤」之始）；与刘景文、苏伯固游七宝寺，题诗竹上。除夜和熙宁旧作，自叹通守此邦、题诗于壁「今二十年矣」。</p>
+<p>「熙宁中，某通守此邦，除夜题一诗于壁，今二十年矣。」</p>
+<p>除夜诗序</p>
+<p>1091</p>
+<p>元祐六年<br>辛未</p>
+<p>五十六岁</p>
+<p>召还翰林承旨，旋知颍州，汝阴赈饥，颍州</p>
+<p>五十六岁，寒食去杭被召还，除翰林承旨。数月后以避弟嫌请郡，知颍州（汝阴）。作《上清储祥宫碑》。冬，汝阴久雪民饥，他彻夜不寐，谋划散谷、平价卖炭薪以救民，叹「可怜扰扰雪中人」，尽显循吏之心。</p>
+<p>「某一夕不寐，念颍人之饥。」</p>
+<p>《侯鲭录》</p>
+<p>「可怜扰扰雪中人。」</p>
+<p>次韵陈履常</p>
+<p>1092</p>
+<p>元祐七年<br>壬申</p>
+<p>五十七岁</p>
+<p>移知扬州，召为尚书，扬州</p>
+<p>五十七岁，自颍州改知扬州，罢除扰民的「万花会」。旋以兵部尚书召还，兼侍读；南郊为卤簿使，迁礼部尚书，加端明殿、翰林侍读二学士。</p>
+<p>1093</p>
+<p>元祐八年<br>癸酉</p>
+<p>五十八岁</p>
+<p>继室王闰之卒；出知定州，京师 → 定州</p>
+<p>五十八岁，继室同安郡君王闰之八月卒于京师。九月，以二学士出知定州——宣仁太后崩、哲宗亲政，旧党失势，苏轼再度外放。作《中山松醪赋》。「今年中山去，白首归无期」，已隐隐预感前路多艰。</p>
+<p>「今年中山去，白首归无期。」</p>
+<p>《雨中示子由》</p>
+<p>1094</p>
+<p>绍圣元年<br>甲戌</p>
+<p>五十九岁</p>
+<p>一贬再贬，安置惠州，惠州</p>
+<p>五十九岁，哲宗绍述新政，苏轼落职知英州；赴任途中再贬宁远军节度副使、惠州安置。十月三日抵惠州，寓居嘉祐寺，作《初到惠州》诗。虔州处士王原不远千里来访，留七十日而去。他在给友人的信中说，已「深念五十九年之非」。</p>
+<p>「杜门烧香，深念五十九年之非矣。」</p>
+<p>《与吴秀才书》</p>
+<p>1095</p>
+<p>绍圣二年<br>乙亥</p>
+<p>六十岁</p>
+<p>迁居合江楼，咏梅，惠州</p>
+<p>六十岁，在惠州，自嘉祐寺迁居合江楼，得江楼开阔之景。上元夜作诗，「去年中山府，老病亦宵兴；今年江海上，云房寄山僧」，对比去岁定州、今岁天涯。作《松风亭下梅花》三首。</p>
+<p>「今年江海上，云房寄山僧。」</p>
+<p>《惠州上元夜》</p>
+<p>1096</p>
+<p>绍圣三年<br>丙子</p>
+<p>六十一岁</p>
+<p>营白鹤新居；朝云卒，葬六如亭，惠州</p>
+<p>六十一岁，在惠州得归善白鹤峰下隙地数亩（古白鹤观基），欣然营建新居。惠州修东西新桥，他捐犀带相助，子由亦以史夫人所赐金钱为助。七月，相伴二十三年的侍妾朝云病卒，他作诗、作墓志以悼，又于栖禅寺大圣塔畔筑亭覆之，名「六如亭」。</p>
+<p>「我年六十一，颓景薄西山。」</p>
+<p>和陶《和张常侍》</p>
+<p>1097</p>
+<p>绍圣四年<br>丁丑</p>
+<p>六十二岁</p>
+<p>白鹤新居成即再贬，渡海儋州，儋州</p>
+<p>六十二岁，闰二月十四日白鹤峰新居落成，长子苏迈携家万里来聚，团圆未久。五月，忽被责授琼州别驾、昌化军（儋州）安置。遂寄家惠州，独与幼子苏过渡海。途中于藤州遇贬雷州的子由，同行至雷州，六月十一日兄弟渡海永别。</p>
+<p>七月十三日抵儋州。初僦官屋，又遭迫逐，乃买地筑茅屋三间，昌化士人畚土运甓相助；偃息桄榔林中，作《桄榔庵铭》。</p>
+<p>「东坡居士谪居儋耳，无地可居，偃息于桄榔林中。」</p>
+<p>《桄榔庵铭》</p>
+<p>1098</p>
+<p>元符元年<br>戊寅</p>
+<p>六十三岁</p>
+<p>儋耳索居，著书为乐，儋州</p>
+<p>六十三岁，在儋州。读《晋书·隐逸传》，作《岭南气候说》。海南以薯芋为粮，他随俗而安。久不得子由书，忧不去心，以《周易》筮之。</p>
+<p>「海南以薯为粮，几米之十六。」</p>
+<p>《记薯说》</p>
+<p>1099</p>
+<p>元符二年<br>己卯</p>
+<p>六十四岁</p>
+<p>上元民夷杂揉；姜唐佐来学，儋州</p>
+<p>六十四岁，在儋州。上元夜应老书生之邀出游，步入僧舍，历小巷，见「民夷杂揉，屠沽纷然」，归舍已三鼓，欣然记之。琼州进士姜唐佐渡海来从他求学——这是他海外教化之功的见证。</p>
+<p>「民夷杂揉，屠沽纷然，归舍已三鼓矣。」</p>
+<p>《己卯夜书》</p>
+<p>1100</p>
+<p>元符三年<br>庚辰</p>
+<p>六十五岁</p>
+<p>大赦北归，渡海别儋，儋州 → 廉州</p>
+<p>六十五岁，在儋州食芋饮水、著书为乐，《书传》成。他谦冲下士，日与当地黎人交游，曾与军使张中同访黎子云，相约凑钱作屋，名「载酒堂」；又负大瓢行歌田间，里中老妇「春梦婆」笑他「昔日富贵，一场春梦」，他深以为然。五月大赦，量移廉州，六月渡海北返，作《过海》诗；后再移永州，复朝奉郎、提举成都府玉局观。</p>
+<p>「内翰昔日富贵，一场春梦。」</p>
+<p>春梦婆·《侯鲭录》</p>
+<p>「投梭每困东邻女，换扇惟逢春梦婆。」</p>
+<p>儋州诗</p>
+<h2>徽宗朝</h2>
+<p>建中靖国 1101</p>
+<p>1101</p>
+<p>建中靖国元年<br>辛巳</p>
+<p>六十六岁</p>
+<p>度岭北归，卒于常州，常州</p>
+<p>六十六岁，度岭北归。正月过南安军，题《石钟山铭》后；至虔州，和旧作《郁孤台》诗。四月舟行至豫章；五月行至真州，瘴毒大作，病暴下，中止于常州。梦中作诗寄朱行中，遂成「南迁绝笔」。</p>
+<p>六月上表请老，以本官致仕。七月二十八日，卒于常州（毗陵），年六十六。吴越之民相与哭于市，太学之士数百人为之饭僧；讣闻四方，贤愚皆咨嗟出涕。次年闰月六日，葬于汝州郏城县钓台乡上瑞里。</p>
+<p>「讣闻于四方，无贤愚皆咨嗟出涕。」</p>
+<p>子由《亡兄墓志》</p>
+<p>「先生文章为百世之师，而忠义尤为天下大闲。」</p>
+<p>王宗稷·年谱赞</p>
+<p>《东坡先生年谱》宋·王宗稷撰<br>白话重述并摘引原文·依原谱纪年为序</p>
+</section>
+<!--/static-->
+<div class="app">
+  <span class="moon" aria-hidden="true"></span>
+
+  <header class="header">
+    <div class="brand-block">
+      <div>
+        <div class="brand">年 谱</div>
+        <div class="brand-en">CHRONICLE · 1036—1101</div>
+        <div class="brand-bottom">东 坡 先 生 年 谱 · 宋 王 宗 稷 撰</div>
+      </div>
+      <div class="brand-vert">自 眉 山 · 至 常 州</div>
+    </div>
+    <div class="seal-round">谱</div>
+  </header>
+  <div class="tagline">丙 子 至 辛 巳 · 六 十 六 年</div>
+
+  <main class="main">
+    <div class="np-intro">南宋王宗稷为苏轼编纂的编年谱录。自景祐三年诞生，至建中靖国元年病逝常州，逐年记录其行迹、诗文与仕宦升沉。下文依原谱纪年，以白话重述，并摘引原文——轻点各年标题，可展开详述。</div>
+
+    <div class="facet-bar">
+      <div class="tag-row" id="facetRow"></div>
+    </div>
+    <div class="ops-row">
+      <button class="ops-btn" id="btnExpand">展 开 全 部</button>
+      <button class="ops-btn" id="btnCollapse">收 起 全 部</button>
+    </div>
+
+    <div id="timeline"></div>
+
+    <div class="np-coda">
+      《东坡先生年谱》 宋 · 王宗稷 撰<br>
+      白话重述并摘引原文 · 依原谱纪年为序
+    </div>
+    <p class="related">相关人物 <a href="https://dongpo-pyq.thewang.net/">苏东坡的朋友圈</a> <a href="https://songhuizong.thewang.net/">宋徽宗</a> <a href="https://history.thewang.net/100-influential-china-history/person/sushi/">历史百人传·苏轼</a></p>
+  </main>
+
+  <nav class="nav">
+    <a class="nav-item" href="index.html"><span class="nav-icon">境</span>时期</a>
+    <a class="nav-item" href="yisheng.html#home"><span class="nav-icon">沉</span>浮沉</a>
+    <a class="nav-item" href="yisheng.html#hour"><span class="nav-icon">辰</span>一日</a>
+    <a class="nav-item" href="yisheng.html#exile"><span class="nav-icon">贬</span>三贬</a>
+    <a class="nav-item" href="yisheng.html#works"><span class="nav-icon">文</span>名作</a>
+    <span class="nav-item active"><span class="nav-icon">谱</span>年谱</span>
+  </nav>
+</div>
+
+<script>
+// 依王宗稷《东坡先生年谱》。y 公元年 nh 年号 gz 干支 p 地点 M 大事 t 标题 g 主题 b 白话 q 引文
+// bt/bs 朝代分段标题。无事之年从略。年龄为虚岁 (y - 1035)。
+var NIANPU = [
+  {y:1036,nh:'景祐三年',gz:'丙子',bt:'仁宗朝',bs:'景祐 · 宝元 · 康定 · 庆历 · 皇祐 · 至和 · 嘉祐　1036 – 1063',p:'眉州眉山',M:1,t:'生于眉州',g:[],b:['十二月十九日，苏轼生于眉州眉山。他后来在诗中屡屡提起自己的生辰，与友人同属丙子，笑称同生共老。相传其命宫在磨蝎，与韩愈相类，议者由此附会他一生「才气汪洋而晚年多难」。'],q:[{t:'嗟我与君皆丙子。',s:'《送沈逵》'},{t:'十二月十九日东坡生日，置酒赤壁矶上。',s:'《玉局文》'}]},
+  {y:1042,nh:'庆历二年',gz:'壬午',p:'眉州',t:'七岁知读书',g:['心境'],b:['七岁的苏轼已知读书。他曾回忆此时见过一位年逾九十的眉州老尼，姓朱，还能说起五代后蜀孟昶宫中的旧事——多年后，这段记忆化作《洞仙歌》的由来。'],q:[{t:'仆七岁时，见眉州老尼，姓朱，年九十余，能知孟昶宫中事。',s:'《洞仙歌》自序'}]},
+  {y:1043,nh:'庆历三年',gz:'癸未',p:'眉州',t:'入小学，师从张易简',g:['心境'],b:['八岁入小学，以道士张易简为师，老师于众弟子中独独看重苏轼与陈太初两人。也在这一年，他从乡校中初见石守道《庆历圣德诗》，追问诗中所颂十一人是谁，少年心志已隐隐可见。'],q:[{t:'吾八岁入小学，以道士张易简为师，师独称吾与陈太初者。',s:'《志林》'}]},
+  {y:1045,nh:'庆历五年',gz:'乙酉',p:'眉州',t:'母授《范滂传》',g:['心境'],b:['父亲宦学四方，母亲程氏亲自授书。读《后汉书·范滂传》至范滂赴死一段，母亲喟然长叹。苏轼在旁问：「我若做范滂，母亲允许吗？」程氏答：「你能做范滂，我难道不能做范滂的母亲？」苏轼自此发奋，立志用世。'],q:[{t:'汝能为滂，吾顾不能为滂母耶？',s:'子由《亡兄墓志》'}]},
+  {y:1047,nh:'庆历七年',gz:'丁亥',p:'眉州',t:'得天石砚',g:['诗文'],b:['十二岁，在纱縠行老宅的空地上与群童凿地为戏，掘得一方异石，叩之铿然有声，后作《天石砚铭》记之。也在这年，父亲苏洵自江南归来。'],q:[{t:'得异石铿然，扣之有声。',s:'《天石砚铭》'}]},
+  {y:1052,nh:'皇祐四年',gz:'壬辰',p:'眉山',t:'始与刘仲达交游',g:[],b:['十七岁，开始与刘仲达往来于眉山之间。'],q:[{t:'余年十七，始与刘仲达往来于眉山。',s:'《满庭芳》序'}]},
+  {y:1054,nh:'至和元年',gz:'甲午',p:'眉州青神',t:'娶王弗',g:['心境'],b:['十九岁，娶眉州青神王方之女王弗，时王弗十六岁。这段姻缘至治平二年王弗病逝而止，她年仅二十七。'],q:[{t:'生十有六岁，而归于某。',s:'《王氏墓志》'}]},
+  {y:1055,nh:'至和二年',gz:'乙未',p:'成都',t:'游成都，谒张安道',g:['仕途'],b:['二十岁，游成都，拜谒张方平（安道）。张一见，便以国士相待。同年，晁美叔慕名求交。'],q:[{t:'某年二十，以诸生见公成都，一见待以国士。',s:'《乐全先生文集序》'}]},
+  {y:1056,nh:'嘉祐元年',gz:'丙申',p:'出蜀 · 过扶风',t:'出蜀，举进士',g:['仕途','迁徙'],b:['二十一岁，离蜀赴京应进士举，途经扶风，一时求宿馆舍不得，只能投宿逆旅。'],q:[{t:'始余丙申岁举进士，过扶风。',s:'《凤鸣驿记》'}]},
+  {y:1057,nh:'嘉祐二年',gz:'丁酉',p:'京师',M:1,t:'礼部登第，欧阳修惊为异人',g:['仕途','诗文','心境'],b:['二十二岁赴礼部试，寓兴国寺浴室院。主考欧阳修得其《刑赏忠厚之至论》，惊为异人，本欲拔为第一，又疑是门生曾巩所作，避嫌置为第二；后以《春秋》对义居首，殿试中乙科。自此为欧阳修、韩琦、富弼所重，皆以国士相待。然而登第未久，四月，母亲程氏卒于眉州，兄弟丁忧归乡。'],q:[{t:'此我辈人也，吾当避之。',s:'欧阳修语 · 《太息一篇》'}]},
+  {y:1059,nh:'嘉祐四年',gz:'己亥',p:'舟行适楚',t:'服除，舟行适楚',g:['诗文','迁徙'],b:['二十四岁，守丧期满。十二月，侍父亲苏洵舟行赴楚，舟中无事，触物成咏，父子兄弟之作合为《南行集》。'],q:[{t:'舟中无事，杂然有触于中，而发于咏叹。',s:'《南行前集序》'}]},
+  {y:1060,nh:'嘉祐五年',gz:'庚子',p:'河南福昌',t:'授福昌县主簿',g:['仕途'],b:['二十五岁，授河南府福昌县主簿。正月过唐州，见太守赵尚宽重修陂渠、灌溉民田，为作《新渠》诗五章。'],q:[{t:'为《新渠诗》五章，以告于道路。',s:'《新渠》诗序'}]},
+  {y:1061,nh:'嘉祐六年',gz:'辛丑',p:'赴凤翔',M:1,t:'制科入三等，签判凤翔',g:['仕途','迁徙'],b:['二十六岁，应制科考试，入第三等（宋制极难得），授大理评事、凤翔府签判——仕途自此始。十二月赴任，与弟苏辙分别，马上赋诗；到任作《石鼓歌》《凤翔八观》。'],q:[{t:'冬十二月岁辛丑，我初从政见鲁叟。',s:'《石鼓》诗'}]},
+  {y:1062,nh:'嘉祐七年',gz:'壬寅',p:'凤翔',t:'官于凤翔',g:['诗文','心境'],b:['二十七岁，官于凤翔。二月作《诏郡吏分往属县决囚》五百言寄子由；重九不预会，登普门寺僧阁，怀念远方的弟弟。'],q:[]},
+  {y:1063,nh:'嘉祐八年',gz:'癸卯',p:'凤翔',t:'作《思治论》',g:['诗文'],b:['二十八岁，仍官凤翔，作《思治论》，论天下治乱之道。'],q:[]},
+  {y:1064,nh:'治平元年',gz:'甲辰',bt:'英宗朝',bs:'治平　1064 – 1067',p:'凤翔',t:'官于凤翔',g:['仕途'],b:['二十九岁，在凤翔任上，任将满。'],q:[]},
+  {y:1065,nh:'治平二年',gz:'乙巳',p:'京师',t:'罢凤翔任，直史馆；妻王弗卒',g:['仕途','心境'],b:['三十岁，自凤翔罢任还朝，判登闻鼓院。英宗久闻其名，欲仿唐故事召入翰林，宰相以近例阻之，乃召试秘阁，入三等，得直史馆。这一年，妻子王弗卒于京师。'],q:[]},
+  {y:1066,nh:'治平三年',gz:'丙午',p:'京师 → 蜀',t:'父苏洵卒，扶柩归蜀',g:['迁徙','心境'],b:['三十一岁，在京师直史馆。四月，父亲苏洵病逝，所修《太常因革礼》书成方奏而未及报。英宗闻而伤之，命有司备舟载丧，归葬于蜀。兄弟扶柩还乡。'],q:[]},
+  {y:1067,nh:'治平四年',gz:'丁未',p:'眉州',t:'居丧，葬苏洵于眉州',g:['心境'],b:['三十二岁，居丧眉州。八月，葬父亲苏洵。'],q:[]},
+  {y:1068,nh:'熙宁元年',gz:'戊申',bt:'神宗朝',bs:'熙宁 · 元丰　1068 – 1085',p:'眉州 → 京师',t:'免丧，造四菩萨阁',g:['心境'],b:['三十三岁，守丧期满。曾从往来僧人之劝，为亡父舍施，载四菩萨版归乡，造大阁藏之，十月作《四菩萨阁记》。'],q:[]},
+  {y:1069,nh:'熙宁二年',gz:'己酉',p:'京师',t:'还朝，监官告院',g:['仕途'],b:['三十四岁，还朝，监官告院。'],q:[]},
+  {y:1070,nh:'熙宁三年',gz:'庚戌',p:'京师',t:'监官告院',g:['诗文'],b:['三十五岁，仍监官告院。作《送章子平》诗；馆阁同僚补外，依例分韵饯送，他多有送别之作。范镇曾举荐他充任谏官。'],q:[]},
+  {y:1071,nh:'熙宁四年',gz:'辛亥',p:'通判杭州',M:1,t:'与新法立异，通判杭州',g:['仕途','迁徙'],b:['三十六岁，王安石欲变科举，神宗令两制三馆集议，苏轼献上三言，不合新党之意；又上《谏买灯疏》。御史遂以杂事诬奏其过失，苏轼一言不辩，乞求外任以避之，除通判杭州。十一月到任，作《初到杭州寄子由》两绝。'],q:[{t:'御史以杂事诬奏先生过失，未尝一言以自辩，乞外任避之。',s:'年谱'}]},
+  {y:1072,nh:'熙宁五年',gz:'壬子',p:'杭州',t:'通判杭州，吉祥寺赏牡丹',g:['诗文'],b:['三十七岁，通判杭州。三月随太守沈立同赏牡丹于吉祥寺，作《牡丹记》；监科场试，有《试院煎茶》《催试官考较戏作》；八月十七登望湖楼观榜；腊月访孤山惠勤、惠思二僧。'],q:[{t:'熙宁五年三月二十三日，余从太守沈公观花于吉祥寺。',s:'《牡丹记》序'}]},
+  {y:1073,nh:'熙宁六年',gz:'癸丑',p:'杭州',t:'观钱塘潮，修六井',g:['诗文','仕途'],b:['三十八岁，通判杭州。八月十五于安济亭上作《观潮》诗；作《钱塘六井记》，记太守陈述古修复六井、济民之利。奔走于润州、秀州、湖州之间，唱和之作甚多。'],q:[{t:'熙宁五年，太守陈公述古至，问民之利病。',s:'《钱塘六井记》'}]},
+  {y:1074,nh:'熙宁七年',gz:'甲寅',p:'杭州 → 密州',t:'纳朝云，移知密州',g:['诗文','迁徙','心境'],b:['三十九岁，通判杭州。是年纳侍妾王朝云，时朝云年方十二。因弟苏辙在济南，求为东州守，遂得移知密州。秋末去杭，与杨元素同舟，张先、陈令举等相从，夜半月出，置酒垂虹亭，八十五岁的张先作《定风波》。'],q:[{t:'夜半月出，置酒垂虹亭上。子野年八十五，以歌词闻于天下。',s:'《记游松江说》'}]},
+  {y:1075,nh:'熙宁八年',gz:'乙卯',p:'密州',t:'到密州任，作《后杞菊赋》',g:['诗文','心境'],b:['四十岁，到密州任，到郡二十余日即上《论灾伤书》，又论密州盐税之弊。作《后杞菊赋》，自述宦游十九年、家计日贫、斋厨萧然。常山祈雨有应，为立雩泉。'],q:[{t:'予仕宦十有九年，家日益贫，移守胶西，而斋厨索然。',s:'《后杞菊赋》序'}]},
+  {y:1076,nh:'熙宁九年',gz:'丙辰',p:'密州',t:'中秋作《水调歌头》怀子由',g:['诗文','心境'],b:['四十一岁，在密州任。中秋欢饮达旦，作《水调歌头》（「明月几时有」）怀念子由，又作《薄薄酒》二章。写《超然台记》寄李清臣，作《表忠观碑》。'],q:[{t:'是年中秋，欢饮达旦，作《水调歌头》怀子由。',s:'年谱'}]},
+  {y:1077,nh:'熙宁十年',gz:'丁巳',p:'徐州',t:'徙知徐州，率民抗洪',g:['仕途','迁徙'],b:['四十二岁，自密州改知徐州。四月赴任，与子由相会于澶濮之间，同赴彭城，留百余日，夜宿逍遥堂。是年黄河决口曹村，八月水抵徐州城下，苏轼督率军民筑堤抗洪，十月水退城全，朝廷降诏奖谕，作《河复》诗。'],q:[{t:'自密徙徐，是岁河决曹村。',s:'子由《墓志》'}]},
+  {y:1078,nh:'元丰元年',gz:'戊午',p:'徐州',t:'筑黄楼，作《放鹤亭记》《日喻》',g:['诗文','仕途'],b:['四十三岁，在徐州任。春旱，于城东石潭置虎头祈雨，作《起伏龙行》。朝廷发钱米、起夫役，改筑徐州外城，于东门建大楼，以黄土垩之，取土能胜水之意，名曰「黄楼」，子由为作《黄楼赋》。又作《放鹤亭记》《日喻》。'],q:[{t:'名之曰黄楼，以土实胜水故也。',s:'《熙宁防河录》'}]},
+  {y:1079,nh:'元丰二年',gz:'己未',p:'湖州 · 御史台狱',M:1,t:'乌台诗案，系狱百日',g:['贬谪','诗文','心境'],b:['四十四岁，三月自徐州移知湖州。言事者摘《湖州到任谢表》为谤，七月二十八日，中使皇甫遵至湖州追摄。亲友惊散，唯王子立、子敏两生不去，送他出郊，慷慨相别。','八月十八日入御史台狱，狱中作《寄子由诗二首》，自以为将死。十二月二十九日，责授黄州团练副使、本州安置——自八月坐狱，至此约百日。出狱再寄子由，有「百日归期恰及春」之句。'],q:[{t:'死生祸福，天也，公其如天何！',s:'王子立 · 《墓志》'},{t:'百日归期恰及春。',s:'出狱诗'}]},
+  {y:1080,nh:'元丰三年',gz:'庚申',p:'黄州',M:1,t:'谪居黄州，寓定惠院、迁临皋',g:['贬谪','迁徙','心境'],b:['四十五岁，责黄州。正月自京师启程，蔡州道上遇雪，过岐亭访故人陈慥（季常），留五日。二月一日抵黄州，寓居定惠院，作《初到黄州》诗；后迁临皋亭。谪居无所用心，遂覃思《易》《论语》，始作《易传》《论语说》。定惠院海棠一株，土人不识其贵，他题诗「也知造物有深意，故遣佳人在幽谷」。'],q:[{t:'也知造物有深意，故遣佳人在幽谷。',s:'《寓居定惠院》'},{t:'到黄州无所用心，覃思《易》《论语》，若有所得。',s:'《上文潞公书》'}]},
+  {y:1081,nh:'元丰四年',gz:'辛酉',p:'黄州',t:'请故营地，躬耕东坡',g:['心境','迁徙'],b:['四十六岁，寓临皋亭。故人马正卿见他乏食，替他向郡中请得城东故营地数十亩，使躬耕其中——「东坡」之名自此而来。冬至，侄安节远来，饮酒甚乐。'],q:[{t:'故人马正卿哀予乏食，于郡请故营地，使躬耕其中。',s:'《东坡八首》序'}]},
+  {y:1082,nh:'元丰五年',gz:'壬戌',p:'黄州',M:1,t:'筑雪堂，自号东坡居士；前后《赤壁赋》',g:['诗文','心境'],b:['四十七岁，在东坡筑雪堂，大雪中落成，四壁绘雪，自号「东坡居士」。三月游蕲水清泉寺，作《浣溪沙》（「谁道人生无再少」）；作《寒食》诗，叹「自我来黄州，已见三寒食」。七月既望游赤壁，作《赤壁赋》；十月复游，作《后赤壁赋》。'],q:[{t:'壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。',s:'《赤壁赋》'},{t:'自我来黄州，已见三寒食。',s:'《寒食》诗'}]},
+  {y:1083,nh:'元丰六年',gz:'癸亥',p:'黄州',t:'《记承天寺夜游》',g:['诗文','心境'],b:['四十八岁，在黄州。十月十二夜至承天寺寻张怀民，相与步于中庭，见庭中月光如积水空明，水中藻荇交横，原是竹柏之影——遂成《记承天寺夜游》。'],q:[{t:'庭中如积水空明，水中藻荇，盖竹柏影也。',s:'《记承天寺夜游》'}]},
+  {y:1084,nh:'元丰七年',gz:'甲子',p:'黄州 → 汝州',M:1,t:'量移汝州，游庐山题西林壁',g:['诗文','迁徙','心境'],b:['四十九岁，四月得量移汝州之命。别雪堂邻里，作《满庭芳》，有「坐见黄州再闰」之句；作《安国寺记》。赴汝途中游庐山，山谷奇秀，应接不暇，作《题西林壁》「不识庐山真面目，只缘身在此山中」；又赴高安别子由。岁末抵泗州。'],q:[{t:'不识庐山真面目，只缘身在此山中。',s:'《题西林壁》'},{t:'嗟我与君皆丙子，四十九年穷不死。',s:'《送沈逵》'}]},
+  {y:1085,nh:'元丰八年',gz:'乙丑',p:'登州 · 还朝',t:'神宗崩，起知登州，召还',g:['仕途','迁徙'],b:['五十岁，上书求居常州，得旨归阳羡。五月复朝奉郎、知登州。到登州仅五日，即以礼部郎官召还；到省半月，除起居舍人。在登州作《海市》诗、《登州蓬莱阁》诗。神宗崩、哲宗立，政局骤变，苏轼命运随之逆转。'],q:[{t:'到郡五日，以礼部郎官召；到省半月，除起居舍人。',s:'年谱'}]},
+  {y:1086,nh:'元祐元年',gz:'丙寅',bt:'哲宗朝',bs:'元祐 · 绍圣 · 元符　1086 – 1100',p:'京师',M:1,t:'骤迁中书舍人、翰林学士',g:['仕途'],b:['五十一岁，以七品服入侍延和殿，改赐银绯，旋除中书舍人，再迁翰林学士、知制诰。旧党执政，苏轼一年之内连擢清要，登仕途之顶。'],q:[{t:'元祐元年，余为中书舍人，复迁翰林学士知制诰。',s:'《志林》'}]},
+  {y:1087,nh:'元祐二年',gz:'丁卯',p:'京师',t:'翰林学士，兼侍读',g:['仕途','诗文'],b:['五十二岁，为翰林学士，复除侍读。所作高文大册，传播于夷夏之间。'],q:[]},
+  {y:1088,nh:'元祐三年',gz:'戊辰',p:'京师',t:'知贡举',g:['仕途','诗文'],b:['五十三岁，任翰林学士，知贡举（主持省试）。门生李方叔不第，愧而作诗谢之。是年有「白发苍颜五十三」之句。'],q:[{t:'白发苍颜五十三。',s:'《和子由元日省宿致斋》'}]},
+  {y:1089,nh:'元祐四年',gz:'己巳',p:'知杭州',M:1,t:'出知杭州',g:['仕途','迁徙'],b:['五十四岁，累章请求外任，除龙图阁学士、知杭州。宣仁太后念其曾辩蔡确之谤，出郊时遣内侍赐龙茶、银盒。七月三日到任，谢表云「江山故国，所至如归」——距上次通守杭州已十六年。子由则代其为翰林学士，并出使契丹。'],q:[{t:'江山故国，所至如归。父老遗民，与臣相问。',s:'知杭州谢表'}]},
+  {y:1090,nh:'元祐五年',gz:'庚午',p:'杭州',t:'治理西湖',g:['仕途','诗文'],b:['五十五岁，在杭州任。上《论西湖状》，疏浚西湖（后世「苏堤」之始）；与刘景文、苏伯固游七宝寺，题诗竹上。除夜和熙宁旧作，自叹通守此邦、题诗于壁「今二十年矣」。'],q:[{t:'熙宁中，某通守此邦，除夜题一诗于壁，今二十年矣。',s:'除夜诗序'}]},
+  {y:1091,nh:'元祐六年',gz:'辛未',p:'颍州',t:'召还翰林承旨，旋知颍州，汝阴赈饥',g:['仕途','迁徙','心境'],b:['五十六岁，寒食去杭被召还，除翰林承旨。数月后以避弟嫌请郡，知颍州（汝阴）。作《上清储祥宫碑》。冬，汝阴久雪民饥，他彻夜不寐，谋划散谷、平价卖炭薪以救民，叹「可怜扰扰雪中人」，尽显循吏之心。'],q:[{t:'某一夕不寐，念颍人之饥。',s:'《侯鲭录》'},{t:'可怜扰扰雪中人。',s:'次韵陈履常'}]},
+  {y:1092,nh:'元祐七年',gz:'壬申',p:'扬州',t:'移知扬州，召为尚书',g:['仕途','迁徙'],b:['五十七岁，自颍州改知扬州，罢除扰民的「万花会」。旋以兵部尚书召还，兼侍读；南郊为卤簿使，迁礼部尚书，加端明殿、翰林侍读二学士。'],q:[]},
+  {y:1093,nh:'元祐八年',gz:'癸酉',p:'京师 → 定州',t:'继室王闰之卒；出知定州',g:['仕途','迁徙','心境'],b:['五十八岁，继室同安郡君王闰之八月卒于京师。九月，以二学士出知定州——宣仁太后崩、哲宗亲政，旧党失势，苏轼再度外放。作《中山松醪赋》。「今年中山去，白首归无期」，已隐隐预感前路多艰。'],q:[{t:'今年中山去，白首归无期。',s:'《雨中示子由》'}]},
+  {y:1094,nh:'绍圣元年',gz:'甲戌',p:'惠州',M:1,t:'一贬再贬，安置惠州',g:['贬谪','迁徙','心境'],b:['五十九岁，哲宗绍述新政，苏轼落职知英州；赴任途中再贬宁远军节度副使、惠州安置。十月三日抵惠州，寓居嘉祐寺，作《初到惠州》诗。虔州处士王原不远千里来访，留七十日而去。他在给友人的信中说，已「深念五十九年之非」。'],q:[{t:'杜门烧香，深念五十九年之非矣。',s:'《与吴秀才书》'}]},
+  {y:1095,nh:'绍圣二年',gz:'乙亥',p:'惠州',t:'迁居合江楼，咏梅',g:['迁徙','诗文','心境'],b:['六十岁，在惠州，自嘉祐寺迁居合江楼，得江楼开阔之景。上元夜作诗，「去年中山府，老病亦宵兴；今年江海上，云房寄山僧」，对比去岁定州、今岁天涯。作《松风亭下梅花》三首。'],q:[{t:'今年江海上，云房寄山僧。',s:'《惠州上元夜》'}]},
+  {y:1096,nh:'绍圣三年',gz:'丙子',p:'惠州',t:'营白鹤新居；朝云卒，葬六如亭',g:['心境','迁徙'],b:['六十一岁，在惠州得归善白鹤峰下隙地数亩（古白鹤观基），欣然营建新居。惠州修东西新桥，他捐犀带相助，子由亦以史夫人所赐金钱为助。七月，相伴二十三年的侍妾朝云病卒，他作诗、作墓志以悼，又于栖禅寺大圣塔畔筑亭覆之，名「六如亭」。'],q:[{t:'我年六十一，颓景薄西山。',s:'和陶《和张常侍》'}]},
+  {y:1097,nh:'绍圣四年',gz:'丁丑',p:'儋州',M:1,t:'白鹤新居成即再贬，渡海儋州',g:['贬谪','迁徙','心境'],b:['六十二岁，闰二月十四日白鹤峰新居落成，长子苏迈携家万里来聚，团圆未久。五月，忽被责授琼州别驾、昌化军（儋州）安置。遂寄家惠州，独与幼子苏过渡海。途中于藤州遇贬雷州的子由，同行至雷州，六月十一日兄弟渡海永别。','七月十三日抵儋州。初僦官屋，又遭迫逐，乃买地筑茅屋三间，昌化士人畚土运甓相助；偃息桄榔林中，作《桄榔庵铭》。'],q:[{t:'东坡居士谪居儋耳，无地可居，偃息于桄榔林中。',s:'《桄榔庵铭》'}]},
+  {y:1098,nh:'元符元年',gz:'戊寅',p:'儋州',t:'儋耳索居，著书为乐',g:['诗文','心境'],b:['六十三岁，在儋州。读《晋书·隐逸传》，作《岭南气候说》。海南以薯芋为粮，他随俗而安。久不得子由书，忧不去心，以《周易》筮之。'],q:[{t:'海南以薯为粮，几米之十六。',s:'《记薯说》'}]},
+  {y:1099,nh:'元符二年',gz:'己卯',p:'儋州',t:'上元民夷杂揉；姜唐佐来学',g:['心境','诗文'],b:['六十四岁，在儋州。上元夜应老书生之邀出游，步入僧舍，历小巷，见「民夷杂揉，屠沽纷然」，归舍已三鼓，欣然记之。琼州进士姜唐佐渡海来从他求学——这是他海外教化之功的见证。'],q:[{t:'民夷杂揉，屠沽纷然，归舍已三鼓矣。',s:'《己卯夜书》'}]},
+  {y:1100,nh:'元符三年',gz:'庚辰',p:'儋州 → 廉州',M:1,t:'大赦北归，渡海别儋',g:['迁徙','心境','诗文'],b:['六十五岁，在儋州食芋饮水、著书为乐，《书传》成。他谦冲下士，日与当地黎人交游，曾与军使张中同访黎子云，相约凑钱作屋，名「载酒堂」；又负大瓢行歌田间，里中老妇「春梦婆」笑他「昔日富贵，一场春梦」，他深以为然。五月大赦，量移廉州，六月渡海北返，作《过海》诗；后再移永州，复朝奉郎、提举成都府玉局观。'],q:[{t:'内翰昔日富贵，一场春梦。',s:'春梦婆 · 《侯鲭录》'},{t:'投梭每困东邻女，换扇惟逢春梦婆。',s:'儋州诗'}]},
+  {y:1101,nh:'建中靖国元年',gz:'辛巳',bt:'徽宗朝',bs:'建中靖国　1101',p:'常州',M:1,t:'度岭北归，卒于常州',g:['迁徙','心境','诗文'],b:['六十六岁，度岭北归。正月过南安军，题《石钟山铭》后；至虔州，和旧作《郁孤台》诗。四月舟行至豫章；五月行至真州，瘴毒大作，病暴下，中止于常州。梦中作诗寄朱行中，遂成「南迁绝笔」。','六月上表请老，以本官致仕。七月二十八日，卒于常州（毗陵），年六十六。吴越之民相与哭于市，太学之士数百人为之饭僧；讣闻四方，贤愚皆咨嗟出涕。次年闰月六日，葬于汝州郏城县钓台乡上瑞里。'],q:[{t:'讣闻于四方，无贤愚皆咨嗟出涕。',s:'子由《亡兄墓志》'},{t:'先生文章为百世之师，而忠义尤为天下大闲。',s:'王宗稷 · 年谱赞'}]}
+];
+
+var FACETS = ['全部', '诗文', '仕途', '贬谪', '迁徙', '心境'];
+var facet = '全部';
+var allOpen = null;   // null: 各年自理; true/false: 全部展开/收起
+var openMap = {};
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function div(cls, text) { return el('div', cls, text); }
+
+function cnAge(n) {
+  var d = ['〇','一','二','三','四','五','六','七','八','九'];
+  if (n < 10) return d[n];
+  if (n < 20) return '十' + (n % 10 ? d[n % 10] : '');
+  var t = Math.floor(n / 10), o = n % 10;
+  return d[t] + '十' + (o ? d[o] : '');
+}
+
+function isOpen(y) {
+  if (Object.prototype.hasOwnProperty.call(openMap, y)) return openMap[y];
+  return allOpen === true;
+}
+function toggle(y) {
+  openMap[y] = !isOpen(y);
+  render();
+}
+
+function renderFacets() {
+  var row = document.getElementById('facetRow');
+  row.textContent = '';
+  FACETS.forEach(function(f) {
+    var chip = el('button', 'tag-chip' + (facet === f ? ' active' : ''), f);
+    chip.addEventListener('click', function() { facet = f; render(); });
+    row.appendChild(chip);
+  });
+}
+
+function render() {
+  renderFacets();
+  var tl = document.getElementById('timeline');
+  tl.textContent = '';
+
+  NIANPU.forEach(function(d) {
+    if (d.bt) {
+      tl.appendChild(div('div-label', d.bt.split('').join(' ')));
+      tl.appendChild(div('era-sub', d.bs));
+    }
+
+    var dim = facet !== '全部' && d.g.indexOf(facet) < 0;
+    var row = div('yr' + (dim ? ' dim' : ''));
+
+    var left = div('yr-left');
+    left.appendChild(div('yr-year', String(d.y)));
+    var era = div('yr-era', d.nh);
+    era.appendChild(document.createElement('br'));
+    era.appendChild(document.createTextNode(d.gz));
+    left.appendChild(era);
+    left.appendChild(div('yr-age', cnAge(d.y - 1035) + ' 岁'));
+    row.appendChild(left);
+
+    var right = div('yr-right');
+    right.appendChild(el('span', 'yr-dot ' + (d.M ? 'major' : 'minor')));
+
+    var head = div('yr-head');
+    head.appendChild(el('span', 'yr-title', d.t));
+    if (d.p) head.appendChild(el('span', 'yr-place', d.p));
+    head.addEventListener('click', function() { toggle(d.y); });
+    right.appendChild(head);
+
+    if (d.g.length) {
+      var tags = div('yr-tags');
+      d.g.forEach(function(t) { tags.appendChild(el('span', null, t)); });
+      right.appendChild(tags);
+    }
+
+    var open = isOpen(d.y);
+    if (open) {
+      var detail = div('yr-detail');
+      d.b.forEach(function(p) { detail.appendChild(el('p', null, p)); });
+      if (d.q.length) {
+        var quotes = div('yr-quotes');
+        d.q.forEach(function(q) {
+          var qd = div('yr-quote');
+          qd.appendChild(div('qt', '「' + q.t + '」'));
+          qd.appendChild(div('qs', q.s));
+          quotes.appendChild(qd);
+        });
+        detail.appendChild(quotes);
+      }
+      right.appendChild(detail);
+    }
+
+    var cue = div('yr-cue', open ? '收 起 ▴' : '展 开 详 述 ▾');
+    cue.addEventListener('click', function() { toggle(d.y); });
+    right.appendChild(cue);
+
+    row.appendChild(right);
+    tl.appendChild(row);
+  });
+}
+
+document.getElementById('btnExpand').addEventListener('click', function() { allOpen = true; openMap = {}; render(); });
+document.getElementById('btnCollapse').addEventListener('click', function() { allOpen = false; openMap = {}; render(); });
+
+render();
+</script>
+</body>
+</html>

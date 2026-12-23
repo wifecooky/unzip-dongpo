@@ -587,6 +587,10 @@ body {
 }
 </style>
 <style>
+.site-nav { display: flex; justify-content: center; gap: 4px 22px; flex-wrap: wrap; margin-top: 18px; position: relative; font-family: var(--serif); font-size: 15px; }
+.site-nav a { color: var(--slate); text-decoration: none; padding: 10px 2px; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--rust); }
+.site-nav a[aria-current] { color: var(--rust); font-weight: 600; border-color: var(--rust); }
 .js #static-text { display: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .related { margin: 28px 16px 12px; font-size: 13px; line-height: 2; text-align: center; letter-spacing: .05em; }
@@ -599,6 +603,7 @@ body {
 <div class="header">
   <h1>解压苏东坡</h1>
   <div class="sub"><span>prompt</span> = "苏东坡" &#12288;|&#12288;全息时空切片</div>
+  <nav class="site-nav" aria-label="苏东坡"><a href="index.html" aria-current="page">八个时期</a><a href="yisheng.html">浮沉一生</a><a href="nianpu.html">年谱</a><a href="https://dongpo-pyq.thewang.net/">朋友圈</a></nav>
 </div>
 
 <div class="timeline-track" id="track">
@@ -683,8 +688,8 @@ body {
 <p>人生最低谷 = 创作最高峰。被剥夺了官职、俸禄、社交、尊严之后，剩下的那个人——才是苏东坡。黄州四年是"苏轼"死去、"苏东坡"诞生的过程。</p>
 <h2>汴京·杭（1086–93，49–56岁）</h2>
 <p>欲把西湖比西子，<br>淡妆浓抹总相宜。</p>
-<p>——《饮湖上初晴后雨》</p>
-<p>元祐五年春，他五十三岁，第二次来杭州。离第一次作通判过去十九年。那时他三十四岁，被新法挤出京师，看见西湖只觉得山水解郁。现在他是翰林学士、知杭州。西湖淤塞过半，他上疏调二十万民夫开浚，把挖出的淤泥堆成一条贯南北的堤——后世叫它苏堤。这是他一生最接近"实干"的一年：没有党派，没有诗祸，只有一湖水和一群民夫。春天里他带朝云游湖，写下"欲把西湖比西子"。朝云是他一生最懂他的女人，她知道他看起来在施政、其实在写诗；她也知道他写诗的时候，其实仍在想黄州那个冬夜。他还不知道：四年后他会被贬到惠州、儋州；朝云会病死在惠州；这条堤会代替他活一千年。</p>
+<p>——《饮湖上初晴后雨》1073年旧作</p>
+<p>元祐五年春，他五十三岁，第二次来杭州。离第一次作通判过去十九年。那时他三十四岁，被新法挤出京师，看见西湖只觉得山水解郁。现在他是翰林学士、知杭州。西湖淤塞过半，他上疏调二十万民夫开浚，把挖出的淤泥堆成一条贯南北的堤——后世叫它苏堤。这是他一生最接近"实干"的一年：没有党派，没有诗祸，只有一湖水和一群民夫。春天里他带朝云游湖，又念起十七年前写的"欲把西湖比西子"。朝云是他一生最懂他的女人，她知道他看起来在施政、其实在写诗；她也知道他写诗的时候，其实仍在想黄州那个冬夜。他还不知道：四年后他会被贬到惠州、儋州；朝云会病死在惠州；这条堤会代替他活一千年。</p>
 <p>翰林学士，知杭州，苏堤缔造者，短暂回春</p>
 <p>身份</p>
 <p>还朝任翰林学士知制诰，后知杭州、颍州、扬州、定州。新党旧党都嫌他</p>
@@ -990,8 +995,8 @@ const P = [
 
   {id:'return', place:'汴京\u00b7杭', years:'1086\u201393', age:'49\u201356岁',
     mood:'#378ADD', moodLabel:'短暂回春',
-    quote:'欲把西湖比西子，\n淡妆浓抹总相宜。', quoteSrc:'《饮湖上初晴后雨》',
-    narrative:'元祐五年春，他五十三岁，第二次来杭州。离第一次作通判过去十九年。那时他三十四岁，被新法挤出京师，看见西湖只觉得山水解郁。现在他是翰林学士、知杭州。西湖淤塞过半，他上疏调二十万民夫开浚，把挖出的淤泥堆成一条贯南北的堤——后世叫它苏堤。这是他一生最接近"实干"的一年：没有党派，没有诗祸，只有一湖水和一群民夫。春天里他带朝云游湖，写下"欲把西湖比西子"。朝云是他一生最懂他的女人，她知道他看起来在施政、其实在写诗；她也知道他写诗的时候，其实仍在想黄州那个冬夜。他还不知道：四年后他会被贬到惠州、儋州；朝云会病死在惠州；这条堤会代替他活一千年。',
+    quote:'欲把西湖比西子，\n淡妆浓抹总相宜。', quoteSrc:'《饮湖上初晴后雨》1073年旧作',
+    narrative:'元祐五年春，他五十三岁，第二次来杭州。离第一次作通判过去十九年。那时他三十四岁，被新法挤出京师，看见西湖只觉得山水解郁。现在他是翰林学士、知杭州。西湖淤塞过半，他上疏调二十万民夫开浚，把挖出的淤泥堆成一条贯南北的堤——后世叫它苏堤。这是他一生最接近"实干"的一年：没有党派，没有诗祸，只有一湖水和一群民夫。春天里他带朝云游湖，又念起十七年前写的"欲把西湖比西子"。朝云是他一生最懂他的女人，她知道他看起来在施政、其实在写诗；她也知道他写诗的时候，其实仍在想黄州那个冬夜。他还不知道：四年后他会被贬到惠州、儋州；朝云会病死在惠州；这条堤会代替他活一千年。',
     states:[
       {text:'翰林学士', cls:'pill-info'},
       {text:'知杭州', cls:'pill-info'},

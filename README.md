@@ -63,7 +63,10 @@
 
 ```
 unzip-dongpo/
-├── index.html     # 单文件全部内容（数据 + 样式 + 逻辑）
+├── index.html     # 八个时期（单文件：数据 + 样式 + 逻辑）
+├── yisheng.html   # 浮沉一生：浮沉、一日、三贬、名作（自 sudongpo 仓库并入）
+├── nianpu.html    # 王宗稷《东坡先生年谱》白话重述（自 sudongpo 仓库并入）
+├── scripts/bake_static.py  # 改内容后运行，更新给搜索引擎和 AI 读的静态正文
 └── README.md
 ```
 
